@@ -1,5 +1,7 @@
 # 🔥 OpenT90B
 
+![OpenT90B Hero Banner](docs/design/hero-banner.jpg)
+
 **Freeing the ALIENTEK T90B USB-C Soldering Iron — one register at a time.** ⚡🛠️
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -21,6 +23,8 @@ Make your soldering iron truly **yours**:
 - 🌡️ **Custom Temperature Profiles & Presets** — Define your own preset ladder (`50, 100, 200, 300, 350, 400 °C` or whatever fits your workflow) in [`firmware/include/config.h`](firmware/include/config.h), driven by a tuned PID v4 controller.
 - 🔊 **Custom Sounds & Audio Cues** — Hack the buzzer melodies and toggle boot, target-reached, key, and sleep cues independently.
 - 🧭 **Custom Gestures & Accelerometer** — Tune auto-rotation, motion deadband, and sleep/wake sensitivity directly in C.
+- 💻 **Native macOS / Linux / Windows Flashing** — Ditch Windows-only vendor tools: flash over USB HID from any OS with [`flash_atk.py`](firmware/tools/flash_atk.py).
+- 🧪 **Test Before You Flash** — Verify UI, safety gates, and PID logic in 1 second on your PC with host unit tests (`make -C firmware test`) and the **Unicorn** CPU emulator.
 
 ---
 
