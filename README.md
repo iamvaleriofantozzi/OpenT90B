@@ -1,6 +1,6 @@
 # 🔥 OpenT90B
 
-![OpenT90B Hero Banner](docs/design/hero-banner.png)
+![OpenT90B Hero Banner](docs/design/hero-banner.gif)
 
 **Freeing the ALIENTEK T90B USB-C Soldering Iron — one register at a time.** ⚡🛠️
 
