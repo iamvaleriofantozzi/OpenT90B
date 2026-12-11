@@ -8,7 +8,19 @@
 [![Releases](https://img.shields.io/github/v/release/iamvaleriofantozzi/OpenT90B?label=Release)](https://github.com/iamvaleriofantozzi/OpenT90B/releases)
 
 OpenT90B is a **clean-room, open-source C11 firmware** and hardware reverse-engineering project for the **ALIENTEK T90B** smart soldering iron.  
-No stock bootloader mods, no closed-source blobs — just readable C, tuned PID control, a custom RGB565 UI, and cross-platform USB HID flashing. ✨
+No stock bootloader mods, no closed-source blobs — just full control over your own hardware. ✨
+
+---
+
+## 💡 Why OpenT90B?
+
+Make your soldering iron truly **yours**:
+
+- 🔓 **Liberate your T90B** — Break free from closed-source vendor firmware while keeping the stock USB HID bootloader intact (restore stock anytime in one command).
+- 🎨 **100% Customizable UI/UX** — Own every single pixel of the 40×160 RGB565 display: layout, palette, 12×12 icons, and themes, with a live 1:1 browser simulator ([`docs/design/ui-themes.html`](docs/design/ui-themes.html)).
+- 🌡️ **Custom Temperature Profiles & Presets** — Define your own preset ladder (`50, 100, 200, 300, 350, 400 °C` or whatever fits your workflow) in [`firmware/include/config.h`](firmware/include/config.h), driven by a tuned PID v4 controller.
+- 🔊 **Custom Sounds & Audio Cues** — Hack the buzzer melodies and toggle boot, target-reached, key, and sleep cues independently.
+- 🧭 **Custom Gestures & Accelerometer** — Tune auto-rotation, motion deadband, and sleep/wake sensitivity directly in C.
 
 ---
 
