@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build firmware
+firmware/build/
+
+# Ghidra (database locali e progetti con username)
+analysis/*.gpr
+analysis/*.rep/
+
+# Dump hardware e firmware proprietari
+analysis/backup/
+t90.atk
+analysis/t90-app.bin
+analysis/t90-disassembly.txt
+analysis/t90-pseudocode.c
+FLASH.BIN
+heat-log*.csv
+
+# Stato locale agenti / IDE / segreti
+.opencode/
+.impeccable/
+docs/plans/
+.env
+.vscode/
+.idea/
+*.swp
