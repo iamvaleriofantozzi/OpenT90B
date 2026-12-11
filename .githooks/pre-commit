@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Auto-regenerate hero-banner.gif & lcd-screen.gif from ui-themes.html whenever UI assets change.
+if git diff --cached --name-only | grep -qE '^(docs/design/ui-themes\.html|docs/design/assets/t90b-base\.png|scripts/render-hero\.py)$'; then
+    echo "[pre-commit] UI changed — regenerating LCD GIF & hero-banner.gif from docs/design/ui-themes.html..."
+    uv run --with playwright --with pillow python3 scripts/render-hero.py
+    git add docs/design/assets/lcd-screen.gif docs/design/hero-banner.gif
+fi
